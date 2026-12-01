@@ -1,0 +1,3 @@
+table a04.rule_version
+function a04.approve_rule_version(uuid)
+function a04.resolve_rule(uuid,date)

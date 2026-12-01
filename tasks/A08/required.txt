@@ -1,0 +1,3 @@
+table a08.employee_document
+function a08.publish_document(uuid,text,text,text)
+function a08.withdraw_document(uuid)

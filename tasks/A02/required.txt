@@ -1,0 +1,4 @@
+table a02.invoice
+table a02.invoice_line
+function a02.issue_invoice(uuid)
+function a02.void_invoice(uuid)

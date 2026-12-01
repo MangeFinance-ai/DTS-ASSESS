@@ -1,0 +1,4 @@
+# A09 notes (facilitator)
+Looking for: ONE definition of overdue (`days <= 0` is current); allocations filtered by the as-of date; void excluded; access check inside the function (a security-definer report that trusts `p_org` would leak); proposal status constrained so a payment cannot be recorded as executed; amount checked against outstanding.
+Common mistakes: `>= 0` for current (due today shown as overdue); counting allocations after the as-of date; summing `total` instead of outstanding; leaving buckets NULL instead of 0; SECURITY DEFINER without membership check; a `paid` status "for later".
+Ask: "Why must the collections screen and this report use the same function?" "What would live payment execution need?" (separate approved service, dual control, bank credentials in a vault: out of scope)

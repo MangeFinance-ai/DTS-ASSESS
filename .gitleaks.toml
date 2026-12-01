@@ -1,0 +1,7 @@
+# Extends the default ruleset. The ONLY allowlisted value is the throwaway local Postgres password used by docker-compose and CI service containers.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "local-only throwaway dev database credential"
+regexes = ['''postgresql://postgres:postgres@(localhost|127\.0\.0\.1)(:[0-9]+)?/postgres''']

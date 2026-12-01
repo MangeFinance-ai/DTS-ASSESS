@@ -1,0 +1,3 @@
+function a09.ar_aging(uuid,date)
+table a09.payment_proposal
+function a09.propose_payment(uuid,numeric)

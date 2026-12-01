@@ -1,0 +1,4 @@
+# A02 notes (facilitator)
+Looking for: composite FKs (or equivalent) that tie entity/customer to the organization; generated `line_total`; counter row locked and incremented inside the same transaction as the issue (gapless, rolled back on failure); immutability enforced in the database (trigger), not just the app; column privileges so users cannot write `status/number/total`; RLS on header and lines.
+Common mistakes: `max(number)+1` (races, gaps); a sequence (gaps on rollback); trusting `country_code` from the client; a GUC "allow" flag any user can set; policies only on the header; `numeric` without scale; deleting issued invoices through cascade.
+Ask: "What if two people issue at the same moment?" "How would you let Finance correct an issued invoice?" (answer: void + new invoice / credit note, never edit) "Where would India GST fields go?"

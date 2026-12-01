@@ -1,0 +1,4 @@
+table a10.ai_usage
+table a10.ai_action_log
+function a10.ai_check_and_record(uuid,text,integer,integer,bigint)
+function a10.log_ai_action(uuid,text,text,text[],text)

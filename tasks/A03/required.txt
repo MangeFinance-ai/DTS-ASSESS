@@ -1,0 +1,4 @@
+table a03.journal
+table a03.journal_line
+function a03.post_journal(uuid,uuid,text,jsonb)
+function a03.reverse_journal(uuid,uuid,text)
